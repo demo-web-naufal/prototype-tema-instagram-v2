@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#191613">
+  <meta name="description" content="Undangan pernikahan Naufal & Anu — sebuah cerita tentang dua hati yang memilih pulang.">
+  <title>Naufal & Anu — The Wedding</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="site-frame">
+    <div class="scene-background" aria-hidden="true"></div>
+    <div class="scene-overlay" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <div class="progress-track" id="progressTrack" aria-label="Progress undangan">
+        <span class="progress-segment is-filled"></span>
+        <span class="progress-segment"></span>
+        <span class="progress-segment"></span>
+        <span class="progress-segment"></span>
+        <span class="progress-segment"></span>
+        <span class="progress-segment"></span>
+        <span class="progress-segment"></span>
+      </div>
+      <div class="topbar-row">
+        <a class="couple-chip" href="#home" aria-label="Kembali ke halaman awal">
+          <span class="monogram"><span>N</span><i>&amp;</i><span>A</span></span>
+          <span class="chip-copy"><strong>Naufal &amp; Anu</strong><small>Wedding day · 15 Aug 2027</small></span>
+        </a>
+        <div class="menu-wrap">
+          <button class="round-button more-button" id="menuButton" aria-label="Buka menu" aria-expanded="false">•••</button>
+          <div class="quick-menu" id="quickMenu" hidden>
+            <button data-go="home">Halaman awal</button>
+            <button data-go="story">Kisah kami</button>
+            <button data-go="event">Detail acara</button>
+            <button data-go="location">Lokasi</button>
+            <button data-go="rsvp">Konfirmasi kehadiran</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <button class="side-arrow side-prev" id="prevButton" aria-label="Halaman sebelumnya">
+      <span aria-hidden="true">←</span><small>PREV</small>
+    </button>
+    <button class="side-arrow side-next" id="nextButton" aria-label="Halaman berikutnya">
+      <small>NEXT</small><span aria-hidden="true">→</span>
+    </button>
+
+    <main class="story-viewport" id="storyViewport" tabindex="0" aria-label="Konten undangan, gulir ke bawah untuk melanjutkan">
+      <section class="story-section cover-section" id="home" data-label="The Wedding">
+        <div class="cover-content">
+          <p class="eyebrow">THE WEDDING OF <span class="sparkle">✳</span></p>
+          <p class="save-date">Save the date</p>
+          <h1 class="hero-names"><span>Naufal <em>&amp;</em></span><span>Anu</span></h1>
+          <div class="ornament-line"></div>
+          <p class="hero-date">SUNDAY, 15 AUGUST 2027</p>
+          <p class="cover-note">Dengan penuh kebahagiaan, kami mengundang Anda untuk menjadi bagian dari hari istimewa kami.</p>
+          <button class="scroll-cue" data-go="story">
+            <span>Scroll to feel our story</span><span class="scroll-icon">↓</span>
+          </button>
+        </div>
+        <div class="tap-hint">TAP TO CONTINUE <span>↘</span></div>
+      </section>
+
+      <section class="story-section content-section story-intro" id="story" data-label="Our Story">
+        <div class="section-shell narrow-shell">
+          <p class="eyebrow">A LITTLE CHAPTER OF US</p>
+          <p class="save-date">Every love story is beautiful</p>
+          <h2 class="section-title">But ours is<br><em>our favorite.</em></h2>
+          <div class="ornament-line"></div>
+          <p class="section-lead">Dari pertemuan sederhana, tumbuh cerita yang tak pernah kami rencanakan. Waktu membawa kami saling mengenal, belajar, dan akhirnya memilih untuk berjalan bersama.</p>
+          <div class="story-quote">“Bukan tentang menemukan seseorang yang sempurna, melainkan tentang memilih satu sama lain setiap hari.”</div>
+          <p class="section-footnote">— Naufal &amp; Anu</p>
+        </div>
+      </section>
+
+      <section class="story-section content-section event-section" id="event" data-label="The Day">
+        <div class="section-shell">
+          <p class="eyebrow">THE DAY WE BEGIN FOREVER</p>
+          <h2 class="section-title">A day to<br><em>remember.</em></h2>
+          <div class="event-grid">
+            <article class="event-card">
+              <span class="event-number">01</span>
+              <span class="event-icon">✧</span>
+              <p class="event-kicker">SACRED MOMENT</p>
+              <h3>Akad Nikah</h3>
+              <p class="event-date">Minggu, 15 Agustus 2027</p>
+              <p class="event-time">08.00 WIB — selesai</p>
+              <div class="event-divider"></div>
+              <p class="event-place">Sasono Budi Luhur<br>Jakarta Selatan</p>
+            </article>
+            <article class="event-card event-card-light">
+              <span class="event-number">02</span>
+              <span class="event-icon">♡</span>
+              <p class="event-kicker">LET'S CELEBRATE</p>
+              <h3>Resepsi</h3>
+              <p class="event-date">Minggu, 15 Agustus 2027</p>
+              <p class="event-time">11.00 — 15.00 WIB</p>
+              <div class="event-divider"></div>
+              <p class="event-place">Sasono Budi Luhur<br>Jakarta Selatan</p>
+            </article>
+          </div>
+          <p class="tiny-note">Merupakan kehormatan bagi kami apabila Anda berkenan hadir dan memberikan doa restu.</p>
+        </div>
+      </section>
+
+      <section class="story-section content-section location-section" id="location" data-label="The Place">
+        <div class="section-shell location-shell">
+          <div class="location-copy">
+            <p class="eyebrow">WHERE THE MAGIC HAPPENS</p>
+            <h2 class="section-title">Find your<br><em>way to us.</em></h2>
+            <p class="section-lead">Kami akan sangat bahagia menyambut kehadiran Anda di hari istimewa kami.</p>
+            <div class="venue-detail">
+              <span class="venue-pin">⌖</span>
+              <div><strong>Sasono Budi Luhur</strong><small>Jl. Taman Melati No. 12<br>Jakarta Selatan, Indonesia</small></div>
+            </div>
+            <a class="outline-link" href="https://www.google.com/maps/search/?api=1&query=Sasono+Budi+Luhur+Jakarta+Selatan" target="_blank" rel="noreferrer">OPEN GOOGLE MAPS <span>↗</span></a>
+          </div>
+          <div class="map-card" aria-label="Ilustrasi peta menuju lokasi acara">
+            <div class="map-street street-one"></div><div class="map-street street-two"></div><div class="map-street street-three"></div>
+            <div class="map-park">TAMAN</div><div class="map-water"></div>
+            <div class="map-marker"><span>✧</span><small>HERE WE ARE</small></div>
+            <div class="map-label map-label-a">JL. TAMAN MELATI</div><div class="map-label map-label-b">JAKARTA SELATAN</div>
+            <div class="map-caption">SASONO BUDI LUHUR</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="story-section content-section gallery-section" id="gallery" data-label="Moments">
+        <div class="section-shell gallery-shell">
+          <p class="eyebrow">FRAGMENTS OF FOREVER</p>
+          <h2 class="section-title">The little things<br><em>we keep.</em></h2>
+          <p class="section-lead">Beberapa potongan cerita yang ingin kami bagikan dengan Anda.</p>
+          <div class="gallery-grid">
+            <button class="gallery-tile tile-large" data-gallery="0" aria-label="Lihat foto detail bunga"><img src="assets/hero-bouquet.png" alt="Rangkaian bunga putih dan blush"/><span>01 / BLOOM</span></button>
+            <button class="gallery-tile tile-tall" data-gallery="1" aria-label="Lihat foto detail kedua"><img src="assets/hero-bouquet.png" alt="Detail bunga dan kain lace"/><span>02 / PROMISE</span></button>
+            <button class="gallery-tile tile-small" data-gallery="2" aria-label="Lihat foto detail ketiga"><img src="assets/hero-bouquet.png" alt="Nuansa romantis hari pernikahan"/><span>03 / FOREVER</span></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="story-section content-section rsvp-section" id="rsvp" data-label="Be Our Guest">
+        <div class="section-shell rsvp-shell">
+          <p class="eyebrow">WE SAVED YOU A SEAT</p>
+          <h2 class="section-title">Will you<br><em>be there?</em></h2>
+          <p class="section-lead">Mohon konfirmasi kehadiran Anda agar kami dapat menyambut dengan sebaik-baiknya.</p>
+          <form class="rsvp-form" id="rsvpForm">
+            <label>Nama lengkap<input type="text" name="name" placeholder="Nama Anda" required maxlength="80"></label>
+            <label>Kehadiran<select name="attendance" required><option value="">Pilih konfirmasi</option><option value="Hadir">Dengan senang hati hadir</option><option value="Tidak hadir">Mohon maaf, berhalangan hadir</option></select></label>
+            <label>Jumlah tamu<select name="guests"><option value="1">1 orang</option><option value="2">2 orang</option><option value="3">3 orang</option><option value="4">4 orang</option></select></label>
+            <button class="solid-button" type="submit">SEND RSVP <span>↗</span></button>
+          </form>
+          <p class="form-note" id="rsvpStatus" aria-live="polite">Konfirmasi tersimpan di perangkat ini.</p>
+        </div>
+      </section>
+
+      <section class="story-section content-section wishes-section" id="wishes" data-label="Wishes">
+        <div class="section-shell wishes-shell">
+          <p class="eyebrow">A NOTE FROM YOUR HEART</p>
+          <h2 class="section-title">Words we will<br><em>keep forever.</em></h2>
+          <form class="wish-form" id="wishForm">
+            <input type="text" name="wishName" placeholder="Nama Anda" maxlength="60" required aria-label="Nama Anda">
+            <textarea name="wishMessage" placeholder="Tuliskan doa dan ucapan terbaik..." rows="3" maxlength="350" required aria-label="Ucapan dan doa"></textarea>
+            <button class="solid-button" type="submit">SEND YOUR WISH <span>↗</span></button>
+          </form>
+          <div class="wish-list" id="wishList" aria-live="polite"></div>
+          <p class="closing-line">With love, <em>Naufal &amp; Anu</em></p>
+        </div>
+      </section>
+    </main>
+
+    <div class="floating-actions">
+      <button class="round-button like-button" id="likeButton" aria-label="Sukai undangan" aria-pressed="false">♡</button>
+      <button class="round-button share-button" id="shareButton" aria-label="Bagikan undangan">↗</button>
+    </div>
+
+    <nav class="bottom-nav" aria-label="Navigasi undangan">
+      <button class="nav-item is-active" data-go="home"><span>⌂</span><small>HOME</small></button>
+      <button class="nav-item" data-go="story"><span>♡</span><small>STORY</small></button>
+      <button class="nav-item" data-go="event"><span>✧</span><small>ACARA</small></button>
+      <button class="nav-item" data-go="gallery"><span>▧</span><small>GALERI</small></button>
+      <button class="nav-item" data-go="rsvp"><span>✉</span><small>RSVP</small></button>
+      <button class="nav-item" data-go="wishes"><span>☏</span><small>UCAPAN</small></button>
+    </nav>
+  </div>
+
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Pratinjau foto">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Tutup">×</button>
+    <img id="lightboxImage" src="assets/hero-bouquet.png" alt="Foto pernikahan">
+    <p>NAUFAL &amp; Anu — A MOMENT TO REMEMBER</p>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
